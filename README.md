@@ -1,6 +1,6 @@
 # maple-syrup
 
-A transparent TUI inspired discord theme.
+A customizable transparent TUI inspired discord theme.
 
 <img width="1918" height="1401" alt="image" src="https://github.com/user-attachments/assets/a92668c4-b41c-4c2e-bfab-8d49e011cc02" />
 
