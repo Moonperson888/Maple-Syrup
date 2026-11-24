@@ -9,3 +9,8 @@ Requires better-discord or vencord.
 
 
 All credit to refract0r i just edited their code check out their theme! https://github.com/refact0r/system24?tab=readme-ov-file
+
+
+# Installation
+
+To install this theme download it from this github repo, then go into discord settings and go to themes. Click on open theme folder, and add the css.
