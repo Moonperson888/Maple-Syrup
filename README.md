@@ -1,16 +1,19 @@
 # maple-syrup
 
-A customizable transparent TUI inspired discord theme.
+A customizable, transparent, rounded Discord theme for **Vencord**.
 
-<img width="1918" height="1401" alt="image" src="https://github.com/user-attachments/assets/a92668c4-b41c-4c2e-bfab-8d49e011cc02" />
+<img width="1918" height="1401" alt="image" src="https://github.com" />
 
+## Installation
 
-Requires better-discord or vencord.
+### Vencord (Local File)
+* Download `maple-syrup.theme.css` from this repository (click the file, then click the **Download raw file** button at the top right).
+* Open Discord **User Settings** → **Vencord** → **Themes**.
+* Click **Open Themes Folder** and drag `maple-syrup.theme.css` inside.
+* Enable **maple-syrup** in your themes list.
 
+## Customization
+* Open `maple-syrup.theme.css` in any text editor and edit the CSS variables at the top of the file to tweak colors, transparency, and rounding.
 
-All credit to refract0r i just edited their code check out their theme! https://github.com/refact0r/system24?tab=readme-ov-file
-
-
-# Installation
-
-To install this theme download it from this github repo, then go into discord settings and go to themes. Click on open theme folder, and add the css.
+## Credits
+* Based on **[system24](https://github.com)** by **[refact0r](https://github.com)** — check out the original theme!
