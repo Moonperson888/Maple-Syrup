@@ -2,7 +2,7 @@
 
 A customizable, transparent, rounded Discord theme for **Vencord**.
 
-<img width="1918" height="1401" alt="image" src="https://github.com" />
+<img width="1918" height="1401" alt="image" src="https://github.com/user-attachments/assets/a92668c4-b41c-4c2e-bfab-8d49e011cc02" />
 
 ## Installation
 
