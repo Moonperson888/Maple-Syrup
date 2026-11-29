@@ -1,4 +1,4 @@
-# maple-syrup
+# Maple-Syrup
 
 A customizable, transparent, rounded Discord theme for **Vencord**.
 
