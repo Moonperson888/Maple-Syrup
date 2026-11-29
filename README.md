@@ -16,4 +16,4 @@ A customizable, transparent, rounded Discord theme for **Vencord**.
 * Open `maple-syrup.theme.css` in any text editor and edit the CSS variables to change transparency roundness and more!
 
 ## Credits
-* Based on **[system24](https://github.com)** by **[refact0r](https://github.com)** — check out the original theme!
+* Based on **[system24](https://github.com/refact0r/system24?tab=readme-ov-file)** by **[refact0r](https://github.com/refact0r)** — check out the original theme!
